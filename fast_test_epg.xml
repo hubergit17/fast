@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="FAST Test">
+  <channel id="fasttest">
+    <display-name>Michael FAST Test Channel</display-name>
+  </channel>
+  <programme start="20251108080000 +0100" stop="20251108083000 +0100" channel="fasttest">
+    <title>FAST Channel Demo: Segment 1</title>
+    <desc>Testvideo mit Loop – prüfe Audio/Video-Sync.</desc>
+  </programme>
+  <programme start="20251108083000 +0100" stop="20251108100000 +0100" channel="fasttest">
+    <title>FAST Channel Demo: Segment 2</title>
+    <desc>Simulierte Ad-Break-Sektion – prüfe SCTE-Marken.</desc>
+  </programme>
+</tv>
